@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Fiesta de Cumpleaños!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎉 ¡Feliz Cumpleaños! 🎂</h1>
+            <p>¡Estás invitado a la fiesta de [Nombre]!</p>
+            <div class="details">
+                <p>📅 Fecha: 15 de Marzo 2026</p>
+                <p>🕕 Hora: 7:00 PM</p>
+                <p>📍 Lugar: [Dirección, Ciudad]</p>
+            </div>
+        </header>
+        <section class="rsvp">
+            <h2>Confirma tu asistencia</h2>
+            <form id="rsvpForm">
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+                <input type="email" id="email" placeholder="Tu email (opcional)">
+                <select id="asiste" required>
+                    <option value="">¿Asistirás?</option>
+                    <option value="si">¡Sí, voy!</option>
+                    <option value="no">No puedo</option>
+                </select>
+                <textarea id="mensaje" placeholder="Mensaje especial (opcional)"></textarea>
+                <button type="submit">Confirmar</button>
+            </form>
+            <div id="mensajeConfirmacion"></div>
+        </section>
+        <section id="listaAsistentes">
+            <h2>Asistencias Confirmadas</h2>
+            <ul id="lista"></ul>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
